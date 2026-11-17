@@ -88,9 +88,11 @@ export default function CustomModal({ work, vimeoThumbnails }) {
                   <div key={i} className="w-full">
                     <Image
                       alt={photo.title}
-                      width="853"
-                      height="480"
-                      src={`${photo.url}?fit=pad&w=853&h=480&bg=rgb:000000`}
+                      width={853}
+                      height={480}
+                      src={`${photo.url}?fit=pad&w=1706&h=960&bg=rgb:000000`}
+                      sizes="(max-width: 700px) 100vw, 700px"
+                      unoptimized
                     />
                     <p className="legend">{photo.title}</p>
                   </div>

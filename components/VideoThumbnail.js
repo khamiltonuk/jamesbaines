@@ -43,10 +43,12 @@ export default function VideoThumbnail({ work, thumbnailData }) {
 
   return (
     <Image
-      src={getVimeoThumbnailUrl(thumbnail_url, 491, 276)}
+      src={getVimeoThumbnailUrl(thumbnail_url, 982, 552)}
       alt={title}
       width={491}
       height={276}
+      sizes="(max-width: 768px) 100vw, 491px"
+      unoptimized
     />
   );
 }
