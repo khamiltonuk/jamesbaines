@@ -10,7 +10,6 @@ module.exports = {
     },
   },
   images: {
-    quality: 85,
     remotePatterns: [
       { hostname: "i.vimeocdn.com" },
       { hostname: "images.ctfassets.net" },
